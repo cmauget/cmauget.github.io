@@ -613,6 +613,225 @@
       padding-left: 2rem;
     }
 
+    /* ── THESIS ── */
+    #thesis {
+      background:
+        linear-gradient(180deg, rgba(126, 184, 164, 0.025), transparent 30rem),
+        var(--bg);
+    }
+
+    .thesis-title-card {
+      border: 1px solid var(--accent);
+      background: var(--surface);
+      padding: 2rem 2.5rem;
+      margin-bottom: 3.5rem;
+    }
+
+    .thesis-title {
+      font-family: var(--serif);
+      font-size: clamp(1.5rem, 2.6vw, 2.2rem);
+      font-style: italic;
+      font-weight: 400;
+      line-height: 1.3;
+      color: var(--text);
+    }
+
+    .thesis-keywords {
+      font-family: var(--mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.08em;
+      color: var(--accent2);
+      margin-top: 1rem;
+    }
+
+    .thesis-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 4rem;
+      align-items: start;
+    }
+
+    .thesis-h3 {
+      font-family: var(--serif);
+      font-size: 1.6rem;
+      font-weight: 400;
+      color: var(--text);
+      margin: 0 0 1rem;
+    }
+
+    .thesis-text .thesis-h3:not(:first-child) { margin-top: 2.5rem; }
+    .thesis-text p { font-size: 1rem; color: #b5b0a8; line-height: 1.9; margin-bottom: 1.2rem; }
+    .thesis-text strong { color: var(--text); font-weight: 400; }
+
+    .thesis-aside { position: sticky; top: 8rem; }
+
+    .formula-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent2);
+      padding: 1.6rem 1.8rem;
+    }
+
+    .formula {
+      font-family: var(--serif);
+      font-size: 1.45rem;
+      color: var(--text);
+      margin: 0.6rem 0 1rem;
+    }
+
+    .formula i { color: var(--accent); }
+    .formula-legend { font-size: 0.82rem; color: var(--muted); line-height: 1.7; }
+    .formula-legend i { color: var(--text); }
+
+    /* pipeline */
+    .pipeline {
+      margin: 4.5rem 0;
+      padding: 2.5rem;
+      border: 1px solid var(--border);
+      background:
+        repeating-linear-gradient(135deg, rgba(232, 228, 220, 0.015) 0 1px, transparent 1px 18px),
+        var(--bg2);
+    }
+
+    .pipeline-label {
+      font-family: var(--mono);
+      font-size: 0.62rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 1.8rem;
+    }
+
+    .pipe-row, .pipe-taps {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr auto 1fr auto 1fr;
+      gap: 1rem;
+      align-items: stretch;
+    }
+
+    .pipe-node {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      padding: 1.1rem 1.2rem;
+    }
+
+    .pipe-world { border-style: dashed; }
+
+    .pipe-kicker {
+      font-family: var(--mono);
+      font-size: 0.58rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .pipe-kicker.teal { color: var(--accent2); }
+    .pipe-name { font-family: var(--serif); font-size: 1.25rem; color: var(--text); margin-top: 0.2rem; }
+    .pipe-sub { font-size: 0.78rem; color: var(--muted); }
+    .pipe-arrow { align-self: center; color: var(--muted); font-size: 1.2rem; }
+
+    .pipe-taps span {
+      text-align: center;
+      color: var(--accent2);
+      font-size: 1.1rem;
+      padding: 0.5rem 0;
+    }
+
+    .pipe-monitor {
+      border: 1px solid var(--accent2);
+      background: rgba(126, 184, 164, 0.05);
+      padding: 1.1rem 1.4rem;
+    }
+
+    .monitor-items { display: flex; flex-wrap: wrap; gap: 0.6rem 1.6rem; margin-top: 0.5rem; }
+    .monitor-items span { font-size: 0.9rem; color: var(--text); }
+    .monitor-items span:last-child { color: var(--accent2); }
+
+    /* research questions */
+    .rq-header { margin-bottom: 1.5rem; }
+
+    .rq-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.2rem;
+    }
+
+    .rq-card {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      padding: 1.6rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+      transition: border-color 0.25s;
+    }
+
+    .rq-card:hover { border-color: var(--accent2); }
+    .rq-card p { font-size: 0.95rem; color: #b5b0a8; line-height: 1.7; flex: 1; }
+    .rq-num { font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.14em; color: var(--accent); text-transform: uppercase; }
+    .rq-why { border-color: rgba(200, 169, 110, 0.45); }
+    .rq-why p { font-style: italic; }
+    .rq-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+
+    .rq-tags span {
+      font-family: var(--mono);
+      font-size: 0.58rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 0.25rem 0.55rem;
+    }
+
+    /* roadmap */
+    .roadmap { margin-top: 4.5rem; }
+
+    .timeline {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.2rem;
+      border-top: 1px solid var(--border);
+      padding-top: 1.8rem;
+    }
+
+    .timeline li { position: relative; }
+
+    .timeline li::before {
+      content: '';
+      position: absolute;
+      top: calc(-1.8rem - 5px);
+      left: 0;
+      width: 9px; height: 9px;
+      border-radius: 50%;
+      background: var(--bg);
+      border: 1px solid var(--muted);
+    }
+
+    .timeline li.is-current::before { background: var(--accent); border-color: var(--accent); box-shadow: 0 0 0 4px rgba(200, 169, 110, 0.18); }
+    .tl-phase { font-family: var(--mono); font-size: 0.6rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+    .timeline li.is-current .tl-phase { color: var(--accent); }
+    .tl-title { font-family: var(--serif); font-size: 1.2rem; color: var(--text); margin: 0.2rem 0 0.5rem; }
+    .timeline p { font-size: 0.86rem; color: var(--muted); line-height: 1.7; }
+
+    @media (max-width: 900px) {
+      .thesis-grid { grid-template-columns: 1fr; gap: 2rem; }
+      .thesis-aside { position: static; }
+      .pipeline { padding: 1.5rem; }
+      .pipe-row { grid-template-columns: 1fr; gap: 0.4rem; }
+      .pipe-arrow { justify-self: center; transform: rotate(90deg); }
+      .pipe-taps { grid-template-columns: 1fr; }
+      .pipe-taps span:not(:first-child) { display: none; }
+      .rq-grid { grid-template-columns: 1fr; }
+      .timeline { grid-template-columns: 1fr 1fr; row-gap: 2.6rem; }
+      .thesis-title-card { padding: 1.5rem; }
+      .timeline li::before { display: none; }
+    }
+
+    @media (max-width: 520px) {
+      .timeline { grid-template-columns: 1fr; }
+    }
+
     /* ── BLOG TEASER ── */
     #blog { background: var(--bg); border-top: 1px solid var(--border); }
 
@@ -762,6 +981,7 @@
     <a class="nav-logo" href="#">Clément Mauget</a>
     <ul class="nav-links">
       <li><a href="#motivation">About</a></li>
+      <li><a href="#thesis">Thesis</a></li>
       <li><a href="#research">Research</a></li>
       <li><a href="#blog">Blog</a></li>
     </ul>
@@ -770,16 +990,16 @@
   <!-- HERO -->
   <section id="hero">
     <div class="hero-left">
-      <div class="hero-tag">Applied Mathematics · AI</div>
+      <div class="hero-tag">PhD Candidate · CEA List</div>
       <h1>Clément <em>Mauget</em></h1>
       <p class="hero-summary">
-        I aim to build <strong>explainable and frugal multimodal AI</strong> systems at the intersection of
-        computer vision, 3D representation, and language. Based in Paris, I'm looking to pursue
-        a PhD with impact in <strong>latent space representation and post-hoc detection</strong>.
+        I'm a PhD candidate at <strong>CEA List</strong> near Paris, working on <strong>runtime uncertainty
+        and failure detection for embodied AI</strong>: how can a robot driven by a vision-language-action model
+        know, while it acts, that it is <strong>outside its competence</strong>?
       </p>
       <div class="cta-group">
         <a href="mailto:clement.mauget@gmail.com" class="btn btn-primary">Get in touch</a>
-        <a href="#research" class="btn btn-outline">Research →</a>
+        <a href="#thesis" class="btn btn-outline">My thesis →</a>
       </div>
     </div>
     <div class="hero-right">
@@ -819,11 +1039,12 @@
         <div style="margin-top: 2rem;">
           <div class="stat-label" style="font-family: var(--mono); font-size:0.6rem; letter-spacing:0.14em; text-transform:uppercase; color: var(--muted); margin-bottom:0.5rem;">Research interests</div>
           <div class="interest-tags">
-            <span class="tag">Explainable AI</span>
-            <span class="tag">Latent Space Representation</span>
-            <span class="tag">Multimodality</span>
-            <span class="tag">Computer Vision</span>
-            <span class="tag">Healthcare AI</span>
+            <span class="tag">OoD Detection</span>
+            <span class="tag">Failure Prediction</span>
+            <span class="tag">Vision-Language-Action Models</span>
+            <span class="tag">World Models</span>
+            <span class="tag">Latent Representations</span>
+            <span class="tag">Trustworthy AI &amp; Policy</span>
           </div>
         </div>
       </div>
@@ -842,6 +1063,12 @@
           in physical reality and use the richness of modality for this purpose. Not more powerful in the abstract, but more trustworthy in the specific.
         </p>
         <p>
+          My thesis turns this into a concrete question for robotics. Generalist robot policies are becoming
+          widely available, yet they fail <strong>silently</strong> under small changes of lighting, viewpoint or
+          instruction. A deployed system should raise its hand before it breaks something. This is also what
+          regulators ask of high-risk AI, and I want my work to be useful on both sides.
+        </p>
+        <p>
           Beyond a standalone research topic, I believe the most interesting problems live at disciplinary boundaries — between computer science and medicine, between perception and language, between the digital and the physical.
         </p>
         <p>
@@ -855,10 +1082,169 @@
 
   <div class="section-divider"><span>§ 02</span></div>
 
+  <!-- THESIS -->
+  <section id="thesis">
+    <div class="section-header">
+      <div class="section-num">02 — PhD Thesis</div>
+      <h2>Knowing when a robot <em>doesn't know</em></h2>
+    </div>
+
+    <div class="thesis-title-card">
+      <div class="featured-label">Working title · CEA List · started 2026</div>
+      <p class="thesis-title">Runtime uncertainty and failure detection for embodied foundation models</p>
+      <p class="thesis-keywords">Runtime uncertainty · Failure detection · Fine-tuning · Representation</p>
+    </div>
+
+    <div class="thesis-grid">
+      <div class="thesis-text">
+        <h3 class="thesis-h3">The problem</h3>
+        <p>
+          <strong>Vision-Language-Action models (VLAs)</strong> such as OpenVLA or π<sub>0</sub> reuse a pretrained
+          vision-language model as a "brain" and add an action head that drives a robot. They score well on
+          standard benchmarks, yet robustness studies like <strong>LIBERO-Plus</strong> show that a slight change of camera
+          viewpoint, layout, lighting or wording can make performance collapse, and the robot does not notice.
+        </p>
+        <p>
+          My thesis asks how to build a <strong>runtime monitor</strong>: a signal, computed while the robot acts,
+          that rises before a failure and triggers an alarm, a slowdown or a hand-over to a human.
+        </p>
+
+        <h3 class="thesis-h3">How the subject evolved</h3>
+        <p>
+          The project started as <strong>out-of-distribution (OoD) detection with Vision Foundation Models and
+          post-hoc methods</strong>. A first literature review (29 papers) showed that OoD detection for
+          vision-language models is close to saturated, while embodied models are spreading fast with little
+          built-in trust. The subject therefore moved to <strong>VLAs and world action models</strong>, which share the
+          VLM backbone but act in the world, and beyond purely post-hoc scores, since a monitor has to run online
+          and on actions.
+        </p>
+      </div>
+
+      <aside class="thesis-aside">
+        <div class="formula-card">
+          <div class="stat-label">The core idea</div>
+          <p class="formula">alarm at time <i>t</i> &nbsp;⇔&nbsp; <i>s</i>(<i>z<sub>t</sub></i>) &gt; <i>τ<sub>t</sub></i></p>
+          <p class="formula-legend">
+            <i>z<sub>t</sub></i>: the model's internal state · <i>s</i>: an uncertainty / OoD score ·
+            <i>τ<sub>t</sub></i>: a threshold that adapts as the environment drifts.
+          </p>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Pipeline diagram -->
+    <div class="pipeline" aria-label="Where the thesis plugs into a VLA">
+      <div class="pipeline-label">Where the monitor plugs in</div>
+      <div class="pipe-row">
+        <div class="pipe-node">
+          <div class="pipe-kicker">Perception</div>
+          <div class="pipe-name">Encoders</div>
+          <div class="pipe-sub">image · instruction · robot state</div>
+        </div>
+        <div class="pipe-arrow" aria-hidden="true">→</div>
+        <div class="pipe-node">
+          <div class="pipe-kicker">Brain</div>
+          <div class="pipe-name">VLM backbone</div>
+          <div class="pipe-sub">reasoning in latent space</div>
+        </div>
+        <div class="pipe-arrow" aria-hidden="true">→</div>
+        <div class="pipe-node">
+          <div class="pipe-kicker">Action</div>
+          <div class="pipe-name">Action expert</div>
+          <div class="pipe-sub">autoregressive or diffusion / flow</div>
+        </div>
+        <div class="pipe-arrow" aria-hidden="true">→</div>
+        <div class="pipe-node pipe-world">
+          <div class="pipe-kicker">World</div>
+          <div class="pipe-name">Robot</div>
+          <div class="pipe-sub">next state</div>
+        </div>
+      </div>
+      <div class="pipe-taps" aria-hidden="true">
+        <span>↓</span><span></span><span>↓</span><span></span><span>↓</span><span></span><span>↓</span>
+      </div>
+      <div class="pipe-monitor">
+        <div class="pipe-kicker teal">Runtime monitor</div>
+        <div class="monitor-items">
+          <span>feature-level OoD scores</span>
+          <span>action uncertainty</span>
+          <span>world-model prediction error</span>
+          <span>→ adaptive, calibrated alarm</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Research questions -->
+    <div class="rq-header">
+      <h3 class="thesis-h3">Research questions</h3>
+    </div>
+    <div class="rq-grid">
+      <article class="rq-card">
+        <div class="rq-num">RQ1</div>
+        <p>Which internal VLA features (vision tower, backbone, action expert) carry the best OoD and failure signal?</p>
+        <div class="rq-tags"><span>VLA</span><span>Runtime monitoring</span></div>
+      </article>
+      <article class="rq-card">
+        <div class="rq-num">RQ2</div>
+        <p>Can a latent world model's prediction error act as a runtime monitor for a VLA?</p>
+        <div class="rq-tags"><span>World models</span><span>JEPA</span></div>
+      </article>
+      <article class="rq-card">
+        <div class="rq-num">RQ3</div>
+        <p>How do fine-tuning and pre-training choices degrade or improve a VLA's confidence signal and robustness, as reported for CLIP?</p>
+        <div class="rq-tags"><span>Fine-tuning</span><span>Representations</span></div>
+      </article>
+      <article class="rq-card">
+        <div class="rq-num">RQ4</div>
+        <p>Can alarm thresholds be learned online under non-stationary distribution shift?</p>
+        <div class="rq-tags"><span>Conformal</span><span>Sequential</span></div>
+      </article>
+      <article class="rq-card">
+        <div class="rq-num">RQ5</div>
+        <p>Does high-dimensional geometry explain near vs far OoD failures of distance-based scores on foundation-model embeddings?</p>
+        <div class="rq-tags"><span>High-dim stats</span><span>OoD</span></div>
+      </article>
+      <article class="rq-card rq-why">
+        <div class="rq-num">Why it matters</div>
+        <p>"How does a deployed system know it is outside its competence?" is the practical form of what the EU AI Act asks of high-risk systems: robustness, human oversight and post-market monitoring.</p>
+        <div class="rq-tags"><span>Trustworthy AI</span><span>Policy</span></div>
+      </article>
+    </div>
+
+    <!-- Roadmap -->
+    <div class="roadmap">
+      <h3 class="thesis-h3">Roadmap</h3>
+      <ol class="timeline">
+        <li class="is-current">
+          <div class="tl-phase">Phase 1 · now</div>
+          <div class="tl-title">Literature review &amp; baselines</div>
+          <p>OoD surveys, VLA architectures, fine-tuning, failure predictors (SAFE, FIPER), world models. ODIN and NegLabel re-implemented.</p>
+        </li>
+        <li>
+          <div class="tl-phase">Phase 2</div>
+          <div class="tl-title">Probing VLA representations</div>
+          <p>Track how LIBERO-Plus perturbations move the latent space, layer by layer, and which features predict failure.</p>
+        </li>
+        <li>
+          <div class="tl-phase">Phase 3</div>
+          <div class="tl-title">World-model monitors</div>
+          <p>Use latent prediction error and density estimates from JEPA-style world models as runtime signals.</p>
+        </li>
+        <li>
+          <div class="tl-phase">Phase 4</div>
+          <div class="tl-title">Calibrated, adaptive alarms</div>
+          <p>Conformal and sequential methods for thresholds that hold under drift, framed as an audit methodology.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <div class="section-divider"><span>§ 03</span></div>
+
   <!-- RESEARCH -->
   <section id="research">
     <div class="section-header">
-      <div class="section-num">02 — Research</div>
+      <div class="section-num">03 — Research</div>
       <h2>Selected work &amp; <em>interests</em></h2>
     </div>
 
@@ -972,7 +1358,7 @@
     </div>
   </section>
 
-  <div class="section-divider"><span>§ 03</span></div>
+  <div class="section-divider"><span>§ 04</span></div>
 
   <!-- BLOG TEASER -->
   <section id="blog">
